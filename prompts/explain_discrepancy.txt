@@ -1,0 +1,7 @@
+The following billing entry has discrepancies:
+Employee: {Employee_Name}, Project: {Project}
+Hours worked: {Hours_Worked}, Hours billed: {Hours_Billed}
+Contract rate: {Rate_per_Hour}, Rate charged: {Rate_Charged}
+Max allowed hours: {Max_Hours_Per_Week}
+Flags: {FLAG}
+Explain what is wrong and suggest the corrective action in 2-3 sentences.
